@@ -4,7 +4,16 @@
   "title": "Slipway CMS",
   "description": "MCP-native CMS: your agent builds pages, components and content as drafts you publish.",
   "websiteUrl": "https://www.slipway.site",
-  "version": "1.0.1",
+  "icons": [
+    {
+      "src": "https://slipwaysite-5ba2-files.on.slipway.site/slipway-icon.4e05e66e.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "version": "1.0.2",
   "remotes": [
     {
       "type": "streamable-http",
