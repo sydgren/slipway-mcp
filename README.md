@@ -1,5 +1,7 @@
 # Slipway CMS MCP server
 
+[![mcptry](https://mcptry.com/badge/site.slipway/cms)](https://mcptry.com/servers/site.slipway/cms)
+
 Slipway is a CMS built for AI agents. Connect your agent to one MCP endpoint and it can build a whole website: pages, layouts, components, theme, collections, texts, forms and redirects. Every change is a draft. A person reviews it and publishes a static site to a CDN.
 
 - Website: https://www.slipway.site
