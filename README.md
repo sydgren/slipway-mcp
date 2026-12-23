@@ -3,7 +3,7 @@
 [![mcptry](https://mcptry.com/badge/site.slipway/cms)](https://mcptry.com/servers/site.slipway/cms)
 [![Slipway CMS MCP connector](https://glama.ai/mcp/connectors/site.slipway/cms/badges/score.svg)](https://glama.ai/mcp/connectors/site.slipway/cms)
 
-Slipway is a CMS built for AI agents. Connect your agent to one MCP endpoint and it can build a whole website: pages, layouts, components, theme, collections, texts, forms and redirects. Every change is a draft. A person reviews it and publishes a static site to a CDN.
+Slipway is a CMS built for AI agents. Connect your agent to one MCP endpoint and it can build a whole website: pages, layouts, components, theme, collections, texts, forms and redirects. Its edits are saved as drafts you can review. The site goes live as static files on a CDN when you say so.
 
 - Website: https://www.slipway.site
 - Docs: https://www.slipway.site/docs
@@ -26,7 +26,7 @@ Slipway is a CMS built for AI agents. Connect your agent to one MCP endpoint and
 
     { "mcpServers": { "slipway": { "url": "https://app.slipway.site/mcp" } } }
 
-### Claude.ai, ChatGPT, Le Chat, Gemini and others
+### Claude.ai, ChatGPT, Grok, Le Chat and others
 
 Add a custom connector with the endpoint above and sign in. Step-by-step guides: https://www.slipway.site/docs
 
@@ -34,16 +34,20 @@ Add a custom connector with the endpoint above and sign in. Step-by-step guides:
 
 | Group | Tools |
 |---|---|
-| Orient | list-sites, get-design-brief, explore, read |
+| Find its way around | list-teams, list-sites, get-design-brief, explore, read |
+| Create a site | list-starters, create-site |
 | Build | save-page, save-partial, save-theme, save-style-preset, save-collection, save-entry, prepare-import, save-translations, save-site-variable, save-form, save-redirect, save-asset, search-stock-photos, delete-entity |
-| Check and show | preview, present-variants, check-site, review-changes |
-| Clients and search | share-draft, list-feedback, query-search-console |
+| Check and show | preview, present-variants, check-site, review-changes, content-history, restore-version |
+| Publish and go back | publish-site, schedule-publish, deployment-status, list-published-versions, restore-published-version, unpublish-site, delete-site |
+| Settings, domains, languages | update-site, save-domain, verify-domain, remove-domain, save-language, remove-language |
+| Clients, forms, people | share-draft, list-feedback, list-submissions, delete-submissions, invite-member, cancel-invitation |
+| Search and visitors | query-search-console, query-traffic |
 
-No tool publishes. Publishing is done by a person in the Slipway app.
+The agent can publish if you allow it when you connect. Slipway tells it to ask you first, unless you have already asked it to go live. That is an instruction to the agent, not a technical block. You can always review the changes and publish in Slipway yourself, and restore the last 5 published versions. More: https://www.slipway.site/docs/review-and-publish
 
 ## Example prompt
 
-> List my Slipway sites. On the first one, read the design brief, then build an About page with a short history, three values and a contact call to action. Save it as a draft and show me the preview.
+> Open my Slipway site [site name]. Read the design brief, then build an About page with a short history, three values and a contact call to action. Save it as a draft and show me the preview.
 
 ## Sites built with Slipway
 
